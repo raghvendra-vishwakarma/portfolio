@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education | Raghvendra Vishwakarma</title>
+
+<style>
+/* ===== BASIC RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  background:#f3f6f9;
+  color:#333;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  background:#2f7f7a;
+  padding:14px 40px;
+  display:flex;
+  justify-content:flex-end;
+  position:sticky;
+  top:0;
+}
+
+nav a{
+  color:#fff;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:500;
+  padding:8px 14px;
+  border-radius:6px;
+}
+
+nav a:hover{
+  background:#fff;
+  color:#2f7f7a;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+  max-width:900px;
+  margin:40px auto;
+  background:#fff;
+  padding:40px;
+  border-radius:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* ===== TITLE ===== */
+h1{
+  color:#2f7f7a;
+  text-align:center;
+  margin-bottom:30px;
+}
+
+/* ===== TIMELINE ===== */
+.timeline{
+  position:relative;
+  padding-left:30px;
+}
+
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:10px;
+  top:0;
+  width:3px;
+  height:100%;
+  background:#2f7f7a;
+}
+
+.timeline-item{
+  margin-bottom:30px;
+  position:relative;
+}
+
+.timeline-item::before{
+  content:"";
+  position:absolute;
+  left:-25px;
+  top:6px;
+  width:14px;
+  height:14px;
+  background:#2f7f7a;
+  border-radius:50%;
+}
+
+.timeline-item h2{
+  margin-bottom:5px;
+  color:#333;
+}
+
+.timeline-item span{
+  font-size:14px;
+  color:#666;
+}
+
+.timeline-item p{
+  margin-top:6px;
+  color:#555;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:600px){
+  .container{
+    margin:20px;
+    padding:25px;
+  }
+}
+/* ===== FOOTER ===== */
+footer{
+  background:#2f7f7a;
+  color:#fff;
+  text-align:center;
+  padding:18px;
+  margin-top:50px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="education.html">Education</a>
+  <a href="skill.html">Skills</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- EDUCATION CONTENT -->
+<div class="container">
+  <h1>Academic Qualifications</h1>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <h2>Master of Computer Applications (MCA)</h2>
+      <span>AKS University, Satna | 2024 – 2025</span>
+      <p>Current CGPA: <strong>7.2</strong></p>
+    </div>
+
+    <div class="timeline-item">
+      <h2>Bachelor of Science (Computer Science)</h2>
+      <span>APS University, Rewa | 2019 – 2021</span>
+      <p>Percentage: <strong>66%</strong></p>
+    </div>
+
+    <div class="timeline-item">
+      <h2>Higher Secondary (12th)</h2>
+      <span>Govt. H.S.S., Ratangawan | 2017</span>
+      <p>Percentage: <strong>72%</strong></p>
+    </div>
+
+    <div class="timeline-item">
+      <h2>Secondary (10th)</h2>
+      <span>Govt. H.S.S., Ratangawan | 2015</span>
+      <p>Percentage: <strong>68%</strong></p>
+    </div>
+
+  </div>
+</div>
+<!-- FOOTER -->
+<footer>
+  © 2026 Raghvendra Vishwakarma | Python Full Stack Developer
+</footer>
+
+</body>
+</html>

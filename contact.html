@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Raghvendra Vishwakarma</title>
+
+<style>
+/* ===== GLOBAL RESET ===== */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  background:#2f7f7a;
+  padding:14px 40px;
+  display:flex;
+  justify-content:flex-end;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  margin-left:18px;
+  font-size:18px;
+  padding:8px 14px;
+  border-radius:6px;
+  transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+  background:#fff;
+  color:#2f7f7a;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact-section{
+  padding:60px 20px;
+  background:#f4f9f9;
+  text-align:center;
+}
+
+.contact-section h1{
+  color:#2f7f7a;
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+.contact-section p{
+  color:#555;
+  margin-bottom:40px;
+  font-size:16px;
+}
+
+/* ===== CONTACT CARDS ===== */
+.contact-grid{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  gap:20px;
+}
+
+.contact-card{
+  background:#fff;
+  padding:22px;
+  border-radius:12px;
+  text-decoration:none;
+  color:#2f7f7a;
+  font-size:18px;
+  font-weight:500;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:all 0.3s ease;
+}
+
+.contact-card:hover{
+  background:#2f7f7a;
+  color:#fff;
+  transform:translateY(-6px);
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#2f7f7a;
+  color:#fff;
+  text-align:center;
+  padding:18px;
+  margin-top:50px;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+     <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="education.html">Education</a>
+  <a href="skill.html">Skills</a>
+  <a href="contact.html" class="active">Contact</a>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+  <h1>Contact Me</h1>
+  <p>Feel free to connect with me for projects, collaboration, or opportunities</p>
+
+  <div class="contact-grid">
+
+    <a href="tel:+919302709107" class="contact-card">
+      📞 +91 9302709107
+    </a>
+
+    <a href="https://mail.google.com/mail" class="contact-card">
+      📧 raghvendrawa89@gmail.com
+    </a>
+
+    <a href="https://www.linkedin.com/in/raghvendra-vishwakarma-3641b8330" target="_blank" class="contact-card">
+      🔗 LinkedIn
+    </a>
+
+    <a href="https://github.com/raghvendra-vishwakarma" target="_blank" class="contact-card">
+      💻 GitHub
+    </a>
+
+    <a href="https://www.facebook.com/raghav_indian09" target="_blank" class="contact-card">
+      📘 Facebook
+    </a>
+
+    <a href="https://www.instagram.com/raghav_indian09" target="_blank" class="contact-card">
+      📸 Instagram
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Raghvendra Vishwakarma | Python Full Stack Developer
+</footer>
+
+</body>
+</html>
